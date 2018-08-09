@@ -1,4 +1,6 @@
-* Project one-two-nine -*- mode: org; -*-
+* Project one-two-nine
+# -*- mode: org; -*-
+#+TITLE: Home
 #+STARTUP: contents hidestars
 ** What is this
 129 is about halfway in the middle of somewhere.
