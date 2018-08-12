@@ -1,0 +1,19 @@
+* as
+This is another start. 'a', because the words are not in any context, yet.
+'as', as this is the plural form. 'b', yes, there is something else.
+
+** For example:
+Applying what will be explored, here. Maybe even developed. There is reflection
+on previous experiences going back right to the start. This started in the
+mid-eighties. Looking back over this with hindsight. Here is how ideas evolved,
+then on a sheet of superflous lineflow.
+#+BEGIN_SRC
+0j @:s_<as>_"s .-4,.d   ! Find the document's start tag !
+@i_<
+
+This is the document header. This is static text; almost
+_
+! more here !
+| ^A nowt found, too bad ^A '
+
+#+END_SRC
