@@ -24,6 +24,7 @@ First, within this 'source tree', as so
 #+END_SRC
 
 And then maybe as some such like, or so
+[[http://www.ietf.org/rfc/rfc2396.txt][RFC2396 "Uniform Resource Indicators"]]
 #+BEGIN_SRC xml
-<DOCTYPE as PUBLIC "https://the-number.github.io/129/129/as">
+<DOCTYPE as SYSTEM "https://the-number.github.io/129/129/as">
 #+END_SRC
