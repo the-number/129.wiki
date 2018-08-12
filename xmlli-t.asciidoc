@@ -1,0 +1,18 @@
+* What is 'as'
+
+Reading this [[http://www.xmlsoft.org/xmldtd.html][page abot DTD]] inspires
+the following to clarify the idea of how to structure this. 'as' in
+structured writing, marked up with tags, "as", "a", and "b". The purpose,
+primarily is to give the subject of this "number" something to chew on.
+
+Declaring this type of document, 'as' like so.
+#+BEGIN_SRC xml
+<!ELEMENT as (a, b)*>
+#+END_SRC
+
+Now the elements that may be within the 'as' [plural of a] container.
+#+BEGIN_SRC xml
+<!ELEMENT a (#PCDATA)>
+<!ELEMENT b (#PCDATA)>
+#+END_SRC
+
