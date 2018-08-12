@@ -16,3 +16,14 @@ Now the elements that may be within the 'as' [plural of a] container.
 <!ELEMENT b (#PCDATA)>
 #+END_SRC
 
+** Now this type can be instantiated
+
+First, within this 'source tree', as so
+#+BEGIN_SRC xml
+<!DOCTYPE as SYSTEM "129/as">
+#+END_SRC
+
+And then maybe as some such like, or so
+#+BEGIN_SRC xml
+<DOCTYPE as PUBLIC "https://the-number.github.io/129/129/as">
+#+END_SRC
