@@ -23,8 +23,8 @@ First, within this 'source tree', as so
 <!DOCTYPE as SYSTEM "129/as">
 #+END_SRC
 
-And then maybe as some such like, or so
-[[http://www.ietf.org/rfc/rfc2396.txt][RFC2396 "Uniform Resource Identifiers"]]
+And then maybe as some such like, or so with
+[[http://www.ietf.org/rfc/rfc2396.txt]["Uniform Resource Identifiers" per RFC2396]]
 #+BEGIN_SRC xml
 <DOCTYPE as SYSTEM "https://the-number.github.io/129/129/as">
 #+END_SRC
